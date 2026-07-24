@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "PeerPrep -- Mock Interview Platform",
+    "description": "Built a full-stack real-time mock interview platform with peer matching, collaborative coding, and WebRTC video interviews.",
+    "link": "https://github.com/SamarthChaugule1228/PeerPrep",
+    "tech": ["React", "Node.js", "WebRTC", "Socket.io", "MongoDB"]
+  },
+  {
+    "id": 2,
+    "title": "IDMS AI – Intelligent Document Management System",
+    "description": "Developed an AI-powered document management system with semantic search using LangGraph, Pinecone, PostgreSQL, and Redis.",
+    "link": "#",
+    "tech": ["LangGraph", "Pinecone", "PostgreSQL", "Redis", "FastAPI"]
+  }
+]
