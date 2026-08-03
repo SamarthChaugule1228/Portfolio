@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedinIn, FaTwitter, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedinIn, FaEnvelope } from 'react-icons/fa';
 import { HiArrowUp } from 'react-icons/hi';
 
 const Footer = () => {
@@ -23,8 +23,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: <FaGithub />, href: 'https://github.com/SamarthChaugule1228', label: 'GitHub' },
     { icon: <FaLinkedinIn />, href: 'https://www.linkedin.com/in/samarth-chaugule-1a41b7228/', label: 'LinkedIn' },
-    { icon: <FaTwitter />, href: '#', label: 'Twitter' },
-    { icon: <FaEnvelope />, href: 'samarthchaugule.pict@gmail.com', label: 'Email' },
+    { icon: <FaEnvelope />, href: 'mailto:samarthchaugule.pict@gmail.com', label: 'Email' },
   ];
 
   const quickLinks = [
@@ -86,17 +85,18 @@ const Footer = () => {
             <h4 className="text-sm font-semibold uppercase tracking-widest text-cyan-600 dark:text-cyan-400 mb-4">
               Connect
             </h4>
-            <div className="flex space-x-4">
+            <div className="flex flex-wrap gap-3">
               {socialLinks.map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
-                  target="_blank"
+                  target={social.href.startsWith('mailto:') ? '_self' : '_blank'}
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-300 hover:scale-110 transition-all duration-200 text-xl"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-slate-50/80 px-3 py-2 text-sm text-slate-600 transition-all duration-200 hover:-translate-y-0.5 hover:border-cyan-400/40 hover:text-cyan-600 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-300 dark:hover:text-cyan-300"
                 >
-                  {social.icon}
+                  <span className="text-base">{social.icon}</span>
+                  <span>{social.label}</span>
                 </a>
               ))}
             </div>

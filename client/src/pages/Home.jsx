@@ -3,6 +3,7 @@ import SectionWrapper from "../components/SectionWrapper";
 import profilePhoto from "../assets/profile.png";
 import { HiArrowRight } from "react-icons/hi";
 import { FiGithub } from "react-icons/fi";
+import { FaLinkedinIn } from "react-icons/fa";
 import { SiLeetcode, SiGeeksforgeeks, SiHackerrank } from "react-icons/si";
 
 const Home = () => {
@@ -94,8 +95,21 @@ const Home = () => {
             </motion.a>
           </motion.div>
 
-          {/* Buttons Row 2 – Coding Profiles */}
-          <motion.div className="flex flex-wrap gap-4" variants={itemVariants}>
+          {/* Buttons Row 2 – Profiles */}
+          <motion.div className="flex flex-wrap gap-3" variants={itemVariants}>
+            {/* LinkedIn */}
+            <motion.a
+              href="https://www.linkedin.com/in/samarth-chaugule-1a41b7228/"
+              target="_blank"
+              rel="noreferrer"
+              className="group relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden border border-blue-400/30 bg-blue-500/10 text-blue-400 hover:text-white hover:bg-blue-500/30 transition-all"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.98 }}
+            >
+              <FaLinkedinIn className="text-lg" />
+              <span className="text-sm font-medium">LinkedIn</span>
+            </motion.a>
+
             {/* LeetCode */}
             <motion.a
               href="https://leetcode.com/u/SamarthChaugule12/"
@@ -111,7 +125,7 @@ const Home = () => {
 
             {/* GeeksforGeeks */}
             <motion.a
-              href="https://auth.geeksforgeeks.org/user/your-profile"   // replace with actual GFG profile URL
+              href="https://www.geeksforgeeks.org/profile/thesam12"
               target="_blank"
               rel="noreferrer"
               className="group relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden border border-green-400/30 bg-green-500/10 text-green-400 hover:text-white hover:bg-green-500/30 transition-all"

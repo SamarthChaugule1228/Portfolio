@@ -1,9 +1,9 @@
 [
   {
     "id": 1,
-    "title": "PeerPrep -- Mock Interview Platform",
+    "title": "PeerPrep - Mock Interview Platform",
     "description": "Built a full-stack real-time mock interview platform with peer matching, collaborative coding, and WebRTC video interviews.",
-    "link": "https://github.com/SamarthChaugule1228/PeerPrep",
+    "link": "https://peer-prep-gules.vercel.app/",
     "tech": ["React", "Node.js", "WebRTC", "Socket.io", "MongoDB"]
   },
   {
