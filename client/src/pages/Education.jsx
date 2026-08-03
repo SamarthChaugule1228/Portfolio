@@ -23,7 +23,7 @@ const educationData = [
     institution: "SCTR's Pune Institute of Computer Technology",
     degree: "Bachelor of Engineering in Information Technology",
     duration: "2024 — 2027",
-    result: "CGPA: 8.95",
+    result: "CGPA: 9.11",
   },
   {
     id: 2,
